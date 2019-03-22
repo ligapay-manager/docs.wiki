@@ -1,0 +1,12 @@
+- 13/02: Apresentação da matéria e turma.
+- 15/02: Discussões sobre grupos e temas.
+- 20/02: Apresentação da idéia.
+- 22/02: Elaboração e apresentação do PMC.
+- 27/02: Elaboração e apresentação de mockups parciais.
+- 01/03: Finalização do Canvas de aquecimento.
+- 06/03: Carnaval.
+- 08/03: Carnaval.
+- 13/03: Professor ausente (motivo pessoal).
+- 15/03: Aula sobre UX, discussões.
+- 20/03: Resumo sobre palestra de design e correção visual de anúncio com objetivo de melhorar o UX.
+- 22/03: Elaboração do diagrama de classes e criação do repositório de documentação
