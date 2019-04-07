@@ -8,16 +8,18 @@
 | RF04 | Time | Gerar link de convite para a liga |
 | RF05 | Time | Remover times da liga (se for time admin e fora do período vigente do campeonato) |
 | RF06 | Time | Travar a entrada de times na liga (se for time admin) |
-| RF07 | Time | Cadastrar vários tipos de premiação dentro de uma mesma liga (se for time admin) |
+| RF07 | Time | Cadastrar premiações para a liga (se for time admin) |
 | RF08 | Time | Editar os tipos e valores das premiações (se for time admin) |
 | RF09 | Time | Remover premiações (se for time admin) |
 | RF10 | Time | Visualizar os times inscritos nas liga |
 | RF11 | Time | Visualizar detalhes sobre cada time incluindo histórico de pontuações e ligas participantes |
-| RF12 | Time | Adicionar dinheiro na minha carteira via cartão de crédito |
-| RF13 | Time | Adicionar dinheiro na minha carteira virtual via boleto |
-| RF14 | Time | Realizar retirada do dinheiro da minha carteira (premiações ou dinheiro inserido) |
-| RF15 | Time | Visualizar o histórico de entradas e saídas da minha carteira |
+| RF12 | Time | Adicionar dinheiro na carteira via cartão de crédito |
+| RF13 | Time | Adicionar dinheiro na carteira virtual via boleto |
+| RF14 | Time | Realizar retirada do dinheiro da carteira (premiações ou dinheiro inserido) |
+| RF15 | Time | Visualizar o histórico de entradas e saídas da carteira |
 | RF16 | Time | Logar com o mesmo login do Cartola FC |
+| RF17 | Time | Se inscrever em uma liga |
+| RF18 | Time | Sair/desistir de uma liga |
 
 ## Requisitos Não Funcionais - RNFs
 
