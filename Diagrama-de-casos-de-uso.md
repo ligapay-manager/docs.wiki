@@ -1,0 +1,1 @@
+![Diagrama de casos de uso](https://github.com/ligapay-manager/docs/blob/master/Use%20Case%20Diagram%20-%20LigaPay%20.pdf)
