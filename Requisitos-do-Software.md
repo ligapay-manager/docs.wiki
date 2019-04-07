@@ -32,11 +32,11 @@
 
 | # | Ator| Descrição |
 | - | - | - |
-| RN01 |  | Ligas com mais de um time não podem ser removidas automaticamente |
-| RN02 |  | Ligas não são removidas após o final da temporada, podendo assim guardar histórico sobre anos anteriores e serem disputadas novamente no ano seguinte |
-| RN03 |  | Em caso de remoção de liga (time admin) ou desistência de um time (time comum), o dinheiro antes gasto na inscrição volta para a carteira (apenas fora do período vigente do campeonato) |
-| RN04 |  | O Time só poderá entrar em uma liga caso tenha saldo na carteira virtual |
-| RN05 |  | Ligas e premiações só podem ser modificadas fora do período vigente do campeonato |
+| RN01 | Sistema | Ligas com mais de um time não podem ser removidas automaticamente |
+| RN02 | Sistema | Ligas não são removidas após o final da temporada, podendo assim guardar histórico sobre anos anteriores e serem disputadas novamente no ano seguinte |
+| RN03 | Sistema | Em caso de remoção de liga (time admin) ou desistência de um time (time comum), o dinheiro antes gasto na inscrição volta para a carteira (apenas fora do período vigente do campeonato) |
+| RN04 | Sistema | O Time só poderá entrar em uma liga caso tenha saldo na carteira virtual |
+| RN05 | Sistema | Ligas e premiações só podem ser modificadas fora do período vigente do campeonato |
 
 ## Histórias de Usuário
 
