@@ -29,13 +29,14 @@ Para ajudar ambas as partes, este projeto tem como objetivo desenvolver um softw
     * [Padrão de Modelo de Negócio](https://github.com/ligapay-manager/docs/wiki/3.-Modelo-de-Neg%C3%B3cio#padr%C3%A3o-de-modelo-de-neg%C3%B3cio)
 
 
-4. **[Projeto Detalhado](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado)**
+4. **[Projeto Detalhado](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado)**
 
-    * [Diagramas para exemplificar a solução](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado#diagrama-para-exemplificar-a-solu%C3%A7%C3%A3o)
-    * [Descrição da Arquitetura de Software](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado#defini%C3%A7%C3%A3o-da-arquitetura-de-software)
-    * [Descrição das tecnologias utilizadas](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado#descri%C3%A7%C3%A3o-das-tecnologias-utilizadas)
-    * [Telas do sistema](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado#telas-do-sistema)
-    * [Modelos do Banco de Dados](https://github.com/Sakamotto/Projeto-Flash/wiki/3.-Projeto-Detalhado#modelo-do-banco-de-dados)
+    * [Diagramas para exemplificar a solução](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado)
+    * [Descrição da Arquitetura de Software](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado#defini%C3%A7%C3%A3o-da-arquitetura-de-software)
+    * [Táticas para tratar atributos de qualidade](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado#t%C3%A1ticas-para-tratar-atributos-de-qualidade)
+    * [Descrição das tecnologias utilizadas](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado#descri%C3%A7%C3%A3o-das-tecnologias-utilizadas)
+    * [Telas do sistema](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado#telas-do-sistema)
+    * [Modelos do Banco de Dados](https://github.com/ligapay-manager/docs/wiki/4.-Projeto-Detalhado#modelo-do-banco-de-dados)
 
 
 5. **[Gestão de Qualidade](https://github.com/Sakamotto/Projeto-Flash/wiki/4.-Gest%C3%A3o-de-Qualidade-(N%C3%ADvel-F))**
