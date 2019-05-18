@@ -10,3 +10,15 @@
 - 15/03: Aula sobre UX, discussões.
 - 20/03: Resumo sobre palestra de design e correção visual de anúncio com objetivo de melhorar o UX.
 - 22/03: Elaboração do diagrama de classes e criação do repositório de documentação
+- 30/03: Início do projeto de frontend com React Native (Sávio)
+- 30/03: Animações no Login (Sávio)
+- 01/04: ESlint, Redux, Redux-Thunk e React Navigation no frontend (Sávio)
+- 02/04: Configuração de ESLint e Docker no projeto de backend (Sávio)
+- 03/04: Configuração do Docker-Compose no backend (Sávio)
+- 04/04: TravisCi no projeto de backend (Sávio)
+- 09/04: Mudança de REST para GraphQL no backend (Sávio)
+- 11/04: Inicio do desenvolvimento da Api do Cartola no backend (Sávio)
+- 12/04: GraphQL no frontend (Sávio)
+- 14/04: Melhoria do processo de autenticação (Sávio)
+- 22/04: Persistência do estado da aplicação no frontend (Sávio)
+- 01/05: Modelos de domínio no backend (Sávio)
